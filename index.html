@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Consulta de informações públicas de perfis TikTok.">
+  <title>TIKTOK OSINT PRO</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">T</span><span>TIKTOK <b>OSINT PRO</b><small>PUBLIC PROFILE INTELLIGENCE</small></span></a><span class="status"><i></i> SISTEMA ONLINE</span></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">⛩ SOCIAL INTELLIGENCE / TIKTOK</div>
+      <h1>Investigue o que é <span>público.</span></h1>
+      <p class="lead">Consulte informações disponibilizadas publicamente por perfis do TikTok em um único painel.</p>
+      <form id="lookup-form" class="search">
+        <span class="at">@</span><input id="username" name="username" maxlength="25" placeholder="Digite o nome de usuário" autocomplete="off" required>
+        <button id="search-btn" type="submit">PESQUISAR <span>↗</span></button>
+      </form>
+      <p class="hint">Exemplo: <code>tiktok</code> · Não use senha nem dados privados.</p>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+    </section>
+    <section id="result" class="result hidden">
+      <div class="section-head"><div><div class="eyebrow">RESULTADO DA CONSULTA</div><h2>Perfil localizado</h2></div><button id="export-btn" class="ghost" type="button">↓ EXPORTAR JSON</button></div>
+      <article class="profile-card">
+        <div class="profile-main"><img id="avatar" alt="Foto pública do perfil" src=""><div class="identity"><h3 id="nickname">— <span id="verified"></span></h3><p id="handle">@—</p><p id="bio" class="bio"></p><a id="profile-link" target="_blank" rel="noopener noreferrer">Abrir perfil no TikTok ↗</a></div></div>
+        <div class="stats">
+          <div><strong id="followers">—</strong><span>SEGUIDORES</span></div><div><strong id="following">—</strong><span>SEGUINDO</span></div><div><strong id="likes">—</strong><span>CURTIDAS</span></div><div><strong id="videos">—</strong><span>VÍDEOS</span></div>
+        </div>
+        <div class="details" id="details"></div>
+        <footer id="source"></footer>
+      </article>
+    </section>
+    <section class="features">
+      <div class="feature"><span>01</span><h3>Consulta pública</h3><p>Nome, biografia, avatar e métricas quando disponibilizados.</p></div>
+      <div class="feature"><span>02</span><h3>Relatório exportável</h3><p>Salve os dados recebidos em JSON para análise própria.</p></div>
+      <div class="feature"><span>03</span><h3>Uso responsável</h3><p>Sem acesso a mensagens, senhas ou conteúdo privado.</p></div>
+    </section>
+    <aside class="notice"><b>IMPORTANTE</b><p>Esta ferramenta não é afiliada ao TikTok. Os dados dependem da disponibilidade da página pública e podem estar incompletos ou desatualizados. Não contorna login, CAPTCHA, bloqueios ou configurações de privacidade.</p></aside>
+  </main>
+  <footer class="page-footer">TIKTOK OSINT PRO · OPEN SOURCE TOOL · USE RESPONSAVELMENTE</footer>
+  <script src="./config.js"></script>\n  <script src="./app.js"></script>
+</body></html>
